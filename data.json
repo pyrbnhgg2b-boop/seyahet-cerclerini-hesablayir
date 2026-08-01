@@ -1,0 +1,22 @@
+[
+  { "sheher": "Paris", "olke": "Fransa", "qite": "Avropa", "otel": 120, "yemek": 45, "neqliyyat": 12, "gezinti": 80, "valyuta": "EUR", "fakt": "Luvr muzeyi dünyada ən çox ziyarət edilən muzeydir." },
+  { "sheher": "London", "olke": "Böyük Britaniya", "qite": "Avropa", "otel": 140, "yemek": 50, "neqliyyat": 15, "gezinti": 90, "valyuta": "GBP", "fakt": "Şəhərdə 170-dən çox muzey var, çoxu pulsuzdur." },
+  { "sheher": "Nyu-York", "olke": "ABŞ", "qite": "Şimali Amerika", "otel": 180, "yemek": 60, "neqliyyat": 20, "gezinti": 100, "valyuta": "USD", "fakt": "Central Park Monakodan da böyükdür." },
+  { "sheher": "Tokio", "olke": "Yaponiya", "qite": "Asiya", "otel": 110, "yemek": 40, "neqliyyat": 10, "gezinti": 70, "valyuta": "JPY", "fakt": "Şəhərdə 160.000-dən çox restoran fəaliyyət göstərir." },
+  { "sheher": "Roma", "olke": "İtaliya", "qite": "Avropa", "otel": 95, "yemek": 40, "neqliyyat": 10, "gezinti": 60, "valyuta": "EUR", "fakt": "Kolizey 2000 ildən çoxdur ayaqdadır." },
+  { "sheher": "Barselona", "olke": "İspaniya", "qite": "Avropa", "otel": 85, "yemek": 35, "neqliyyat": 9, "gezinti": 55, "valyuta": "EUR", "fakt": "Sagrada Familiya 140 ildən çoxdur tikilir." },
+  { "sheher": "İstanbul", "olke": "Türkiyə", "qite": "Avropa", "otel": 60, "yemek": 25, "neqliyyat": 7, "gezinti": 40, "valyuta": "TRY", "fakt": "Şəhər iki qitədə yerləşən yeganə mega şəhərdir." },
+  { "sheher": "Dubay", "olke": "BƏƏ", "qite": "Asiya", "otel": 150, "yemek": 55, "neqliyyat": 18, "gezinti": 120, "valyuta": "AED", "fakt": "Burj Khalifa dünyanın ən hündür binasıdır." },
+  { "sheher": "Banqkok", "olke": "Tailand", "qite": "Asiya", "otel": 40, "yemek": 18, "neqliyyat": 5, "gezinti": 30, "valyuta": "THB", "fakt": "Şəhərdə 400-dən çox buddist məbəd var." },
+  { "sheher": "Bali (Denpasar)", "olke": "İndoneziya", "qite": "Asiya", "otel": 45, "yemek": 20, "neqliyyat": 8, "gezinti": 35, "valyuta": "IDR", "fakt": "Adada 20.000-dən çox məbəd mövcuddur." },
+  { "sheher": "Praqa", "olke": "Çexiya", "qite": "Avropa", "otel": 70, "yemek": 28, "neqliyyat": 7, "gezinti": 45, "valyuta": "CZK", "fakt": "Praqa Qalası dünyanın ən böyük qədim qalasıdır." },
+  { "sheher": "Amsterdam", "olke": "Niderland", "qite": "Avropa", "otel": 130, "yemek": 45, "neqliyyat": 10, "gezinti": 70, "valyuta": "EUR", "fakt": "Şəhərdə kanallar ümumi uzunluğu 100 km-dən çoxdur." },
+  { "sheher": "Berlin", "olke": "Almaniya", "qite": "Avropa", "otel": 90, "yemek": 35, "neqliyyat": 9, "gezinti": 55, "valyuta": "EUR", "fakt": "Berlin divarının qalıqları hələ də görünür." },
+  { "sheher": "Sinqapur", "olke": "Sinqapur", "qite": "Asiya", "otel": 160, "yemek": 40, "neqliyyat": 12, "gezinti": 85, "valyuta": "SGD", "fakt": "Dünyanın ən təmiz şəhərlərindən biri sayılır." },
+  { "sheher": "Vyana", "olke": "Avstriya", "qite": "Avropa", "otel": 100, "yemek": 38, "neqliyyat": 9, "gezinti": 60, "valyuta": "EUR", "fakt": "Şəhər illərdir \"yaşamaq üçün ən yaxşı şəhər\" seçilir." },
+  { "sheher": "Lissabon", "olke": "Portuqaliya", "qite": "Avropa", "otel": 75, "yemek": 30, "neqliyyat": 7, "gezinti": 45, "valyuta": "EUR", "fakt": "Şəhər yeddi təpə üzərində qurulub." },
+  { "sheher": "Qahirə", "olke": "Misir", "qite": "Afrika", "otel": 45, "yemek": 15, "neqliyyat": 6, "gezinti": 50, "valyuta": "EGP", "fakt": "Böyük Piramida 4500 ildən çoxdur ayaqdadır." },
+  { "sheher": "Rio de Janeyro", "olke": "Braziliya", "qite": "Cənubi Amerika", "otel": 80, "yemek": 30, "neqliyyat": 10, "gezinti": 55, "valyuta": "BRL", "fakt": "Məsih heykəli dünyanın yeni 7 möcüzəsindəndir." },
+  { "sheher": "Sidney", "olke": "Avstraliya", "qite": "Avstraliya", "otel": 140, "yemek": 45, "neqliyyat": 13, "gezinti": 80, "valyuta": "AUD", "fakt": "Opera evinin dam örtüyü 1 milyon kaşıdan ibarətdir." },
+  { "sheher": "Budapeşt", "olke": "Macarıstan", "qite": "Avropa", "otel": 65, "yemek": 25, "neqliyyat": 6, "gezinti": 40, "valyuta": "HUF", "fakt": "Şəhər isti bulaqları ilə \"hamamlar şəhəri\" adlanır." }
+]

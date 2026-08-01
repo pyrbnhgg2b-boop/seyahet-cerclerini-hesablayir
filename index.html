@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Səyahət Xərcləri Planlayıcısı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <svg class="route-svg" viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg">
+    <path class="route-path" d="M10,250 C160,60 420,320 630,40"/>
+    <g class="route-plane" transform="translate(600,55) rotate(20)">
+      <path d="M0 6 L18 0 L18 4 L8 8 L8 14 L14 16 L14 19 L0 15 L-14 19 L-14 16 L-8 14 L-8 8 L-18 4 L-18 0 Z"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="hero-eyebrow">Səyahət Xərcləri Planlayıcısı</div>
+    <h1>Xəyalını planla,<br><em>büdcəni</em> bil,<br>səyahətə çıx.</h1>
+    <p class="lead">Büdcəni, gün sayını və səyahət tərzini yaz — sistem dünyanın 20 şəhəri arasından sənə uyğun olanları saniyələr içində tapsın.</p>
+    <button class="hero-cta" onclick="document.getElementById('planner-form').scrollIntoView({behavior:'smooth'})">
+      İndi büdcəni yoxla →
+    </button>
+  </div>
+</section>
+
+<!-- ============ PLANNER FORM ============ -->
+<section class="planner">
+  <div class="wrap">
+    <form id="planner-form" class="ticket">
+      <div class="field">
+        <label for="budget">Ümumi büdcə (USD)</label>
+        <input type="number" id="budget" placeholder="1500" min="0" required>
+      </div>
+      <div class="field">
+        <label for="days">Gün sayı</label>
+        <input type="number" id="days" placeholder="7" min="1" required>
+      </div>
+      <div class="field style-field">
+        <label for="style">Səyahət tərzi</label>
+        <select id="style">
+          <option value="0.7">Büdcə</option>
+          <option value="1" selected>Orta</option>
+          <option value="1.6">Lüks</option>
+        </select>
+      </div>
+      <div class="submit-cell">
+        <button type="submit">Şəhərləri tap</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ 3 STEPS ============ -->
+<section class="steps">
+  <div class="wrap">
+    <div class="steps-head">
+      <div class="kicker">Necə işləyir</div>
+      <h2>Üç sadə addım</h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Büdcəni daxil et</h3>
+        <p>Neçə günə, nə qədər pulla və hansı tərzdə səyahət etmək istədiyini yuxarıdakı biletdə yaz.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Uyğun şəhərləri kəşf et</h3>
+        <p>Sistem 20 şəhərin real xərc məlumatı əsasında büdcənə uyğun olanları seçir və ən sərfəlidən başlayaraq sıralayır.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Səyahətini planla</h3>
+        <p>Seçdiyin şəhərin xərc bölgüsünə bax, qalıq büdcəni gör və yol hazırlığına rahatca başla.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESULTS ============ -->
+<section class="results" id="results-section">
+  <div class="wrap">
+    <div class="results-head">
+      <div>
+        <h2>Şəhərlər</h2>
+        <p id="results-summary">Nəticələri görmək üçün yuxarıda büdcəni daxil et.</p>
+      </div>
+    </div>
+
+    <div class="filters">
+      <select id="filter-qite">
+        <option value="">Bütün qitələr</option>
+      </select>
+      <select id="filter-price">
+        <option value="">Bütün qiymətlər</option>
+        <option value="0-500">$0 – $500</option>
+        <option value="500-1000">$500 – $1000</option>
+        <option value="1000-2000">$1000 – $2000</option>
+        <option value="2000-999999">$2000+</option>
+      </select>
+    </div>
+
+    <div class="cards" id="cards-container"></div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta">
+  <div class="wrap">
+    <h2>Növbəti səyahətin harada olacaq, bilmirsən?</h2>
+    <p>Büdcəni yaz, qalanını bizə burax — indi pulsuz sına!</p>
+    <button class="hero-cta" onclick="document.getElementById('planner-form').scrollIntoView({behavior:'smooth'})">Pulsuz sına →</button>
+  </div>
+</section>
+
+<footer>
+  Səyahət Xərcləri Planlayıcısı — bütün qiymətlər 1 nəfər üçün gündəlik təxmini orta dəyərdir (USD).
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
